@@ -10,9 +10,9 @@ My primary focus was on the analytical data flow, prompt engineering, and the in
 
 | Contribution | Artifact | Description | 
 | :----- | :----- | :----- | 
-| **User Interface (UI)** | [Link the Screenshot of the ShopLens AI App Interface here] | Designed and prototyped the UI (using a modern front-end stack) for an intuitive, responsive user experience, crucial for a **SaaS application's adoption**. | 
-| **Input/Output Logic** | [Link the Original Dice Photo here] | Established the core logic for **image handling and output format** (PNG, JPEG), demonstrating a clear understanding of file management within a data pipeline. | 
-| **Prompt Engineering** | [Link the Final Processed Dice Photo here] | Used **Prompt Engineering** expertise (e.g., `studio tabletop, soft shadow, minimal`) to drive precise, high-quality results from the Generative AI API. | 
+| **User Interface (UI)** | [Will Update Soon] | Designed and prototyped the UI (using a modern front-end stack) for an intuitive, responsive user experience, crucial for a **SaaS application's adoption**. | 
+| **Input/Output Logic** | [[Link the Original Dice Photo here](https://github.com/paramdeepnijjer-blip/-ShopLens-AI-Intelligent-Product-Background-Generator/blob/main/Test.jpg)] | Established the core logic for **image handling and output format** (PNG, JPEG), demonstrating a clear understanding of file management within a data pipeline. | 
+| **Prompt Engineering** | [[Link the Final Processed Dice Photo here](https://github.com/paramdeepnijjer-blip/-ShopLens-AI-Intelligent-Product-Background-Generator/blob/main/Test%202.png)] | Used **Prompt Engineering** expertise (e.g., `studio tabletop, soft shadow, minimal`) to drive precise, high-quality results from the Generative AI API. | 
 
 ## 🛠️ Architectural Stack (Focus on Design)
 This demonstrates a practical understanding of how scalable, modern data systems are structured:
